@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contract Information Extractor</title>
+    <meta name="description" content="Contract Information Extractor organizes explicitly stated contract metadata, clauses, and party obligations from user-supplied contract text.">
+    <style>
+      :root { color-scheme: light; --ink: #172033; --muted: #526071; --line: #d7dde7; --bg: #f7f9fc; --panel: #ffffff; --accent: #0f766e; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+      header, main, footer { width: min(960px, calc(100% - 32px)); margin: 0 auto; }
+      header { padding: 24px 0 16px; border-bottom: 1px solid var(--line); }
+      nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+      nav a { color: var(--accent); text-decoration: none; font-weight: 700; }
+      nav a:focus-visible, a:focus-visible { outline: 3px solid #94d2bd; outline-offset: 3px; }
+      main { padding: 28px 0 40px; }
+      section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; margin: 0 0 18px; }
+      h1 { font-size: 2rem; line-height: 1.2; margin: 0; }
+      h2 { font-size: 1.25rem; margin: 0 0 8px; }
+      p, ul { margin-top: 0; }
+      code { background: #edf2f7; padding: 2px 5px; border-radius: 4px; }
+      footer { color: var(--muted); border-top: 1px solid var(--line); padding: 18px 0 28px; font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Contract Information Extractor</h1>
+      <p>Organize explicitly stated contract metadata, clauses, and party obligations from user-supplied contract text.</p>
+      <nav aria-label="Primary navigation">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/support">Support</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>What this app does</h2>
+        <ul>
+          <li>Extracts basic contract information that is explicitly present in supplied text.</li>
+          <li>Extracts key clauses that already exist in the contract text.</li>
+          <li>Organizes clearly stated party obligations.</li>
+          <li>Extracts deliverables, deadlines, and dependencies when they are stated in the text.</li>
+          <li>Returns structured results, including empty values or missing-field markers for information not found.</li>
+          <li>Processes only text actively supplied by the user.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>When ChatGPT should use it</h2>
+        <p>Use this app when a user wants to organize contract basics, find existing contract clauses, organize obligations written in a contract, or convert contract text into structured information.</p>
+      </section>
+      <section>
+        <h2>Input and output</h2>
+        <p>The app accepts plain contract text supplied by the user. The current version does not support PDF upload, OCR, images, external file retrieval, URL retrieval, or external contract databases.</p>
+        <p>It returns structured contract metadata, extracted contract clauses, party obligations, deliverables, deadlines, dependencies, missing fields, and structured errors.</p>
+      </section>
+      <section>
+        <h2>Available tools</h2>
+        <ul>
+          <li><code>extract_contract_metadata</code>: extracts contract type, parties, dates, value, payment terms, and governing law when stated.</li>
+          <li><code>extract_contract_clauses</code>: extracts existing payment, termination, confidentiality, liability, intellectual property, and delivery clauses.</li>
+          <li><code>extract_contract_obligations</code>: organizes stated party obligations, deliverables, deadlines, and dependencies.</li>
+        </ul>
+        <p>MCP endpoint: <code>POST /mcp</code></p>
+      </section>
+      <section>
+        <h2>What this app does not do</h2>
+        <ul>
+          <li>It does not determine contract legality, validity, or enforceability.</li>
+          <li>It does not assess legal risk, rate fairness, determine breach, or assign fault.</li>
+          <li>It does not modify, recommend, or draft clauses or contracts.</li>
+          <li>It does not provide legal advice.</li>
+          <li>It does not send, submit, publish, save contracts, or access external systems.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Data handling</h2>
+        <p>The application code processes contract text actively supplied by the user. The app itself does not create accounts, does not use an application database to persist contract text, does not call external APIs, and does not send contract content to third-party business services. Hosting and platform infrastructure may process necessary request data or logs under their applicable policies.</p>
+        <p>Users should avoid submitting sensitive, confidential, or third-party data unless they have the right to process it.</p>
+      </section>
+      <section>
+        <h2>Support</h2>
+        <p>Contact <a href="mailto:sidcraigau@gmail.com">sidcraigau@gmail.com</a> for support.</p>
+      </section>
+    </main>
+    <footer>
+      <p>Last updated: July 17, 2026</p>
+    </footer>
+  </body>
+</html>

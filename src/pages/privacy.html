@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy | Contract Information Extractor</title>
+    <meta name="description" content="Privacy information for Contract Information Extractor.">
+    <style>
+      :root { color-scheme: light; --ink: #172033; --muted: #526071; --line: #d7dde7; --bg: #f7f9fc; --panel: #ffffff; --accent: #0f766e; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+      header, main, footer { width: min(960px, calc(100% - 32px)); margin: 0 auto; }
+      header { padding: 24px 0 16px; border-bottom: 1px solid var(--line); }
+      nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+      nav a { color: var(--accent); text-decoration: none; font-weight: 700; }
+      nav a:focus-visible, a:focus-visible { outline: 3px solid #94d2bd; outline-offset: 3px; }
+      main { padding: 28px 0 40px; }
+      section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; margin: 0 0 18px; }
+      h1 { font-size: 2rem; line-height: 1.2; margin: 0; }
+      h2 { font-size: 1.25rem; margin: 0 0 8px; }
+      p, ul { margin-top: 0; }
+      footer { color: var(--muted); border-top: 1px solid var(--line); padding: 18px 0 28px; font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Privacy</h1>
+      <p>Contract Information Extractor organizes contract information from user-supplied text.</p>
+      <nav aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/support">Support</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Data collected</h2>
+        <p>The app receives contract text actively supplied by the user and may receive an optional request intent. It does not actively retrieve external accounts or contracts and does not require user registration.</p>
+      </section>
+      <section>
+        <h2>How input is used</h2>
+        <p>Input is used to extract explicitly present contract information, organize clauses, organize obligations, return structured results, and reject requests outside the app scope.</p>
+      </section>
+      <section>
+        <h2>How output is generated</h2>
+        <p>Output is generated from user-supplied text using deterministic text processing, fixed fields, and fixed rules. The app does not use external model APIs, legal databases, or external fact lookup.</p>
+      </section>
+      <section>
+        <h2>Retention</h2>
+        <p>The application code does not intentionally persist contract text in an application database. Requests may be processed by hosting and platform infrastructure under their applicable policies.</p>
+      </section>
+      <section>
+        <h2>External sharing</h2>
+        <p>The app code does not send contract text to external business APIs, does not sell contract information, does not use it for advertising, and does not build user profiles.</p>
+      </section>
+      <section>
+        <h2>External API policy</h2>
+        <p>The app uses no external API, no CRM, no legal database, no third-party contract analysis service, and no external model API.</p>
+      </section>
+      <section>
+        <h2>Account and login policy</h2>
+        <p>The app has no accounts, no login, and no OAuth. It does not access a user's Google Drive, Dropbox, CRM, or other external accounts.</p>
+      </section>
+      <section>
+        <h2>User controls</h2>
+        <p>Users decide what text to submit, may remove or omit sensitive content before submitting, may choose not to use the app, and may contact support with privacy questions.</p>
+      </section>
+      <section>
+        <h2>Read-only boundary</h2>
+        <p>The app only processes input text. It does not modify original contracts, write to external systems, send contracts, submit contracts, or publish contracts.</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Contact <a href="mailto:sidcraigau@gmail.com">sidcraigau@gmail.com</a>.</p>
+      </section>
+    </main>
+    <footer>
+      <p>Last updated: July 17, 2026</p>
+    </footer>
+  </body>
+</html>
