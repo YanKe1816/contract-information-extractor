@@ -10,6 +10,7 @@ import termsPage from "./pages/terms.html";
 import supportPage from "./pages/support.html";
 
 const tools = [metadataTool, clausesTool, obligationsTool] as const;
+const REVIEW_SHELL_REVISION = "2026-07-17-chatgpt-assistance-wording";
 
 export interface Env {
   OPENAI_APPS_CHALLENGE?: string;
